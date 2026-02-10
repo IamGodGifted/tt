@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Open this ❤️</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #fff;
+      font-family: Arial, sans-serif;
+    }
+    .pink {
+      color: hotpink;
+      font-size: 45px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="pink">I love you</div>
+</body>
+</html>
